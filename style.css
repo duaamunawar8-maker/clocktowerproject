@@ -1,0 +1,83 @@
+body{
+    color: rgb(249, 242, 242);
+        background-color:#efe4c6;   
+        box-sizing: border-box;
+  
+}
+.nav{
+    background-image: url(Homepage-Background-Image1.jpg);
+    width: 100%;
+    height:auto;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+margin-top: 0px;
+    border-image: url(homepage-Gold_Border-06.png) 10 stretch;
+   display: flex;
+    justify-content: center;
+    color: white;
+}
+.navitem{
+
+    /* display: flex;
+    justify-content: center; */
+    color: white;
+}
+.navitem2{
+    margin-top: 400px ;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    
+}
+.bten{
+    background-color:rgb(1, 28, 1);
+    color: grey;
+}
+.video{
+margin: 100px;
+    
+}
+.vlogo{
+   
+    display: flex;
+    justify-content: center;
+}
+iframe{
+    width: 100%;
+ 
+}
+.leftt{
+    background-color: #707D6C;
+
+    padding: 50px;
+    display: flex;
+    justify-content: center;    
+    FLex-direction: column;
+}
+.about{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+}
+.left2{
+    background-color:#273F33 ;
+    padding: 50px;
+    display: flex;
+    justify-content: center;    
+    FLex-direction: column;
+}
+.aboutcart{
+    display: flex;
+    justify-content: center;
+margin: 20px;
+    padding: 20px;
+
+    border-radius: 10px;
+}
+.card{
+    margin: 20px;
+border:none;
+        background-color:#efe4c6;   
+    border-radius: 10px;
+}
