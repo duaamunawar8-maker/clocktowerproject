@@ -1,0 +1,163 @@
+
+@media (max-width: 780px){
+    img{
+        max-width: 100%;
+        height: auto;
+    }
+    .nav{
+        width: 100%;
+       box-sizing: border-box;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        max-width: 100%;
+   
+    }
+    .clrnav{
+        display: none;
+    }
+    .aboutcart{
+ display: flex;
+ flex-direction: column;
+ max-width: 100%;
+    }
+    .cart-body{
+        display: flex;
+       
+    }
+    .card{
+        width: 100%;
+    }
+    .leftt{
+      max-width: 100%;
+      font-size: medium;
+      box-sizing: border-box;
+    }
+    .about{
+        max-width: 100%;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+
+    }
+    .about2{
+         max-width: 100%;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+    }
+    .about3{
+         max-width: 100%;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+    }
+    .left2{
+      max-width: 100%;
+      font-size: x-small;
+      box-sizing: border-box;
+    }
+    .carousel{
+        display: flex;
+        flex-direction: column;
+        max-width: 100%;
+    }
+    .mb-0{
+        font-size:xx-small ;
+        flex-direction: row;
+    }
+    .cart{
+        width: 100%;
+        box-sizing: border-box;
+    }
+    .cart-title{
+box-sizing: border-box;
+        max-width: 100%;
+    }
+    .cart-text{
+box-sizing: border-box;
+        max-width: 100%;
+    }
+    .video {
+        margin: 10px;
+        width: auto;
+    }
+
+    .carousel-inner {
+        width: 100%;
+    }
+
+    .carousel-item {
+        width: 100% !important;
+        box-sizing: border-box;
+    }
+
+    .carousel-item img {
+        width: 100%;
+        height: auto;
+    }
+
+    .mb-0 {
+        font-size: 14px;
+    }
+    .btn-icon{
+        display: flex;
+        flex-direction: row;
+}
+select{
+    display: block;
+}
+}
+
+@media screen and (min-width: 781px) and (max-width: 1300px) {
+.nav{
+    width: 100%;
+    box-sizing: border-box;
+    justify-content: space-around;
+    align-items: center;
+    max-width: 100%;
+}
+.about{
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+
+}
+    .video {
+        margin: 10px;
+        width: auto;
+    }
+    .leftt{
+        width: 50%;
+       padding: 30px;
+        box-sizing: border-box;
+    }
+   
+    
+    .right{
+ width: 50%;
+       /* padding: 30px; */
+        box-sizing: border-box;
+    }
+    .right2{
+        width: 100%;
+       /* padding: 30px; */
+        box-sizing: border-box;
+    }
+    .leftimg, .rightimg{
+        width: 100%;
+        height: 100%;
+    }
+.navvv{
+    display: flex;
+justify-content: center;
+align-items: center;
+width: 100%;
+margin: 0 auto;
+flex-wrap: wrap;
+
+}
+  .imgset{
+    width: 80%;      
+}
+
+}

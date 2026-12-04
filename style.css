@@ -1,8 +1,14 @@
 body{
-    color: rgb(249, 242, 242);
+    color: #070606;
         background-color:#efe4c6;   
         box-sizing: border-box;
+        width: 100%;
   
+}
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
 }
 .nav{
     background-image: url(Homepage-Background-Image1.jpg);
@@ -16,6 +22,7 @@ margin-top: 0px;
    display: flex;
     justify-content: center;
     color: white;
+    max-width: none;
 }
 .navitem{
 
@@ -81,3 +88,55 @@ border:none;
         background-color:#efe4c6;   
     border-radius: 10px;
 }
+.hotelname{
+    width:100%;
+  
+}
+.hoteldesc{
+    background-color: #f3f7f2;
+}
+.signin{
+    background-image: url(ct.jpeg);
+    background-size: cover;
+    /* background-position: center; */
+    background-repeat: no-repeat;
+}
+.signinbox{
+    display: flex;
+    justify-content: center;    
+    flex-direction: column;
+    align-items: center;
+    color: rgb(68, 57, 30);
+    width: 100%;
+    height: auto;
+
+}
+.form{
+    margin: 80px;
+    background-color: #8b9488;
+    padding: 20px;
+    border-radius: 10px;
+    box-sizing: border-box;
+
+    border-radius: 30px;
+    
+   
+}
+a{
+    text-decoration: none;
+}
+.clrnav{
+    color: #f3f7f2;
+}
+select{
+    display: none;
+}
+ .nav{
+gap: 30px;
+    }
+    .nl{
+        color: #f3f7f2;
+        /* margin: 10px;
+        padding: 10px; */
+  /
+    }
